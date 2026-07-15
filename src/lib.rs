@@ -9,5 +9,7 @@
 //! at the top of every frame; read colors through [`theme::palette`].
 
 pub mod icon;
+#[cfg(feature = "shell")]
+pub mod shell;
 pub mod theme;
 pub mod widgets;

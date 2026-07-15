@@ -7,6 +7,10 @@ edition = "2021"
 
 [dependencies]
 egui = "0.35"
+eframe = { version = "0.35", optional = true, default-features = false, features = ["wgpu", "default_fonts"] }
+
+[features]
+shell = ["dep:eframe"]
 
 [lints.clippy]
 use_self = "warn"
